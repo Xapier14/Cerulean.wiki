@@ -1,4 +1,3 @@
-# Cerulean UI
 > **Warning**
 >
 > This wiki is heavily under-construction and is subject to change once the project releases.
